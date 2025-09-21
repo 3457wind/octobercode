@@ -1,0 +1,42 @@
+-60.341, 59.401, 100
+-58.927, 57.987, 100
+-57.513, 56.573, 100
+-56.098, 55.158, 100
+-54.684, 53.744, 100
+-53.27, 52.33, 100
+-51.856, 50.916, 100
+-50.441, 49.502, 98.011
+-49.447, 47.911, 95.549
+-49.403, 45.911, 95.473
+-49.303, 43.914, 95.309
+-49.14, 41.921, 95.222
+-48.921, 39.933, 95.13
+-48.639, 37.953, 94.932
+-48.294, 35.983, 94.825
+-47.888, 34.025, 92.911
+-47.412, 32.082, 90.135
+-46.873, 30.156, 87.272
+-46.26, 28.253, 84.312
+-45.581, 26.372, 81.244
+-44.827, 24.52, 78.055
+-43.998, 22.7, 74.73
+-43.096, 20.915, 71.251
+-42.109, 19.176, 67.592
+-41.045, 17.483, 63.724
+-39.899, 15.844, 59.606
+-38.668, 14.268, 55.181
+-37.349, 12.765, 50.369
+-35.944, 11.343, 45.046
+-34.452, 10.011, 39.004
+-32.874, 8.783, 31.835
+-31.213, 7.671, 22.486
+-29.481, 6.689, 0
+-29.481, 6.689, 0
+-12.085, -3.18, 0
+endData
+127
+100
+200
+-60.341, 59.401, -54.897, 53.957, -54.897, 53.957, -49.454, 48.514
+-49.454, 48.514, -49.454, 28.463, -41.073, 12.642, -29.481, 6.689
+#PATH.JERRYIO-DATA {"appVersion":"0.8.3","format":"LemLib v0.5","gc":{"robotWidth":15,"robotHeight":18,"robotIsHolonomic":false,"showRobot":true,"uol":2.54,"pointDensity":2,"controlMagnetDistance":1.968503937007874,"fieldImage":{"displayName":"V5RC 2025 - High Stakes","signature":"V5RC 2025 - High Stakes","origin":{"__type":"built-in"}},"coordinateSystem":"VEX Gaming Positioning System"},"paths":[{"segments":[{"controls":[{"uid":"hMo4eaqrOs","x":-60.341,"y":59.401,"lock":false,"visible":true,"heading":320,"__type":"end-point"},{"uid":"AQnpH8Yy3L","x":-49.45385371685127,"y":48.51396419419973,"lock":false,"visible":true,"heading":320,"__type":"end-point"}],"speedProfiles":[],"lookaheadKeyframes":[],"uid":"LHGQobbZSo"},{"controls":[{"uid":"AQnpH8Yy3L","x":-49.45385371685127,"y":48.51396419419973,"lock":false,"visible":true,"heading":320,"__type":"end-point"},{"uid":"5DOYnKPiqx","x":-49.45385371685128,"y":28.462987710965777,"lock":false,"visible":true,"__type":"control"},{"uid":"Ce5gQ6B3zQ","x":-41.073172139874586,"y":12.641514079663967,"lock":false,"visible":true,"__type":"control"},{"uid":"y5PWIiivcS","x":-29.481201360504944,"y":6.68888043620388,"lock":false,"visible":true,"heading":140,"__type":"end-point"}],"speedProfiles":[],"lookaheadKeyframes":[],"uid":"me7eQXHsUv"}],"pc":{"speedLimit":{"minLimit":{"value":0,"label":"0"},"maxLimit":{"value":127,"label":"127"},"step":1,"from":20,"to":100},"bentRateApplicableRange":{"minLimit":{"value":0,"label":"0"},"maxLimit":{"value":1,"label":"1"},"step":0.001,"from":0,"to":0.1},"maxDecelerationRate":127},"name":"Path","uid":"2UBxgV0Mo8","lock":false,"visible":true}]}
